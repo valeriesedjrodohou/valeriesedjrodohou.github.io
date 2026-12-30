@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Valérie Sèdjro DOHOU</title>
+<meta name="description" content="Portfolio de Valérie Sèdjro DOHOU, étudiante en Licence 3 Systèmes Informatiques et Logiciels au Bénin : mobile, web, design, bases de données et IA.">
+<meta name="theme-color" content="#060b14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23060b14'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='%231fd6c8'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cursor-ring"><span class="cursor-label">Voir</span></div>
+<div class="cursor-dot"></div>
+<div id="date-heure" class="date-heure"></div>
+
+<nav class="head">
+  <a class="logo" href="#accueil" aria-label="ValS, accueil">Val<span>S</span></a>
+  <button class="burger" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul class="nav-links">
+    <li><a href="#accueil">Accueil</a></li><li><a href="#a-propos">À propos</a></li><li><a href="#competences">Compétences</a></li><li><a href="#projets">Projets</a></li><li><a href="#contact">Contact</a></li><li><a href="CV/CV-Valerie-DOHOU.pdf" target="_blank" rel="noopener">CV</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="accueil">
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <p class="hero-tag">Développeuse mobile &amp; web · Design · Data &amp; IA</p>
+      <h1 class="hero-name"><span>DOHOU</span><br>Valérie Sèdjro</h1>
+      <p class="hero-intro">Étudiante en Licence 3 Systèmes Informatiques et Logiciels à l'UATM GASA Formation, je conçois des applications mobiles, web et desktop, du modèle de données jusqu'à l'interface.</p>
+      <p class="hero-subtitle">Mon objectif : la data visualisation appliquée à l'IA, là où la rigueur technique rencontre la beauté de la représentation.</p>
+      <div class="hero-buttons">
+        <a href="CV/CV-Valerie-DOHOU.pdf" class="hero-cta" download>Télécharger mon CV</a>
+        <a href="#projets" class="hero-cta outline">Voir mes projets</a>
+      </div>
+    </div>
+    <div class="hero-image-wrapper"><img class="hero-photo" src="images/valerie.jpg" alt="Valérie Sèdjro DOHOU"></div>
+  </div>
+  <div class="hero-line">Scroll</div>
+</section>
+
+<section id="a-propos" class="about-section">
+  <div class="section-header row"><span class="section-num">01</span><h2 class="section-title">À propos</h2><div class="section-line"></div></div>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>Je suis <strong>Valérie Sèdjro DOHOU</strong>, étudiante en Systèmes Informatiques et Logiciels au Bénin. En tant qu'<strong>INFP</strong>, je ne cherche pas seulement à accomplir des tâches : je cherche à ce qu'elles résonnent avec mes convictions.</p>
+      <p>J'aime explorer les données comme on explore un territoire inconnu. Chaque jeu de données raconte une histoire, et je veux être celle qui la révèle avec <strong>élégance visuelle</strong>, en m'appuyant sur <strong>SQL</strong>, <strong>Python</strong>, <strong>UML</strong> et <strong>Merise</strong>.</p>
+      <p>Je développe avec l'<strong>IA générative</strong>, et c'est vers son application à la data science que je veux me spécialiser. Explorer le monde, c’est aussi savoir s’adapter et pivoter. Ma nature entière me permet de m’investir avec ferveur dans ce que j’entreprends, transformant la technique en un outil d’expression personnelle. Dans mon univers, la rigueur de l’analyste et l’intuition de l’exploratrice ne font qu’un : elles me permettent de bâtir des solutions qui sont non seulement fonctionnelles, mais profondément humaines.</p>
+    </div>
+    <div class="about-stats">
+      <div class="stat-card"><div class="stat-num">L3</div><div class="stat-label">Systèmes informatiques &amp; logiciels</div></div>
+      <div class="stat-card"><div class="stat-num">10+</div><div class="stat-label">Compétences</div></div>
+      <div class="stat-card"><div class="stat-num">10+</div><div class="stat-label">Projets Réalisés</div></div>
+      <div class="stat-card"><div class="stat-num">Data × IA</div><div class="stat-label">Objectif</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="competences" class="skills-section">
+  <div class="skills-wrapper">
+    <div class="section-header row"><span class="section-num">02</span><h2 class="section-title">Compétences</h2><div class="section-line"></div></div>
+    <div class="skills-list">
+      <div class="skill-item"><div class="skill-label"><span class="skill-name">Développement avec l'IA générative</span><span class="skill-pct">88%</span></div><div class="skill-track"><div class="skill-fill" data-width="88"></div></div></div>
+      <div class="skill-item"><div class="skill-label"><span class="skill-name">HTML / CSS</span><span class="skill-pct">70%</span></div><div class="skill-track"><div class="skill-fill" data-width="70"></div></div></div>
+      <div class="skill-item"><div class="skill-label"><span class="skill-name">UML / Merise</span><span class="skill-pct">65%</span></div><div class="skill-track"><div class="skill-fill" data-width="65"></div></div></div>
+      <div class="skill-item"><div class="skill-label"><span class="skill-name">Python</span><span class="skill-pct">65%</span></div><div class="skill-track"><div class="skill-fill" data-width="65"></div></div></div>
+      <div class="skill-item"><div class="skill-label"><span class="skill-name">Réact</span><span class="skill-pct">62%</span></div><div class="skill-track"><div class="skill-fill" data-width="62"></div></div></div>
+      <div class="skill-item"><div class="skill-label"><span class="skill-name">SQL</span><span class="skill-pct">60%</span></div><div class="skill-track"><div class="skill-fill" data-width="60"></div></div></div>
+      <div class="skill-item"><div class="skill-label"><span class="skill-name">Flutter</span><span class="skill-pct">60%</span></div><div class="skill-track"><div class="skill-fill" data-width="60"></div></div></div>
+      <div class="skill-item"><div class="skill-label"><span class="skill-name">Figma / Graphisme</span><span class="skill-pct">58%</span></div><div class="skill-track"><div class="skill-fill" data-width="58"></div></div></div>
+      <div class="skill-item"><div class="skill-label"><span class="skill-name">Java</span><span class="skill-pct">30%</span></div><div class="skill-track"><div class="skill-fill" data-width="30"></div></div></div>
+      <div class="skill-item"><div class="skill-label"><span class="skill-name">PHP</span><span class="skill-pct">30%</span></div><div class="skill-track"><div class="skill-fill" data-width="30"></div></div></div>
+    </div>
+    <div class="process">
+      <div class="step"><b>01</b><h4>Explorer</h4><p>Écouter et comprendre en profondeur pour identifier les enjeux réels.</p></div>
+      <div class="step"><b>02</b><h4>Structurer</h4><p>Bâtir une architecture claire avant de plonger dans le code.</p></div>
+      <div class="step"><b>03</b><h4>Créer</h4><p>Donner vie aux idées avec soin, minutie et authenticité.</p></div>
+      <div class="step"><b>04</b><h4>Livrer</h4><p>Partager un résultat utile qui reflète une vérité technique.</p></div>
+    </div>
+  </div>
+</section>
+
+<div id="projets">
+  <section class="historiques-section">
+    <div class="section-header"><span class="tag">Captures d'écran</span><h2>Aperçus en images</h2><div class="divider"></div></div>
+    <div class="diaporama">
+      <button type="button" class="diaporama-btn prev" aria-label="Précédent">&#10094;</button>
+      <div class="diaporama-track">
+        <div class="site-card diaporama-slide"><img src="images/image6.webp" alt="Gestion des salles de réunion" loading="lazy"><div class="site-card-body"><span class="cat">Salles de réunion</span><p>Application desktop en Java Swing : formulaire de réservation avec salle, horaires, motif et validation par l'administrateur.</p></div></div>
+        <div class="site-card diaporama-slide"><img src="images/image.webp" alt="Gestion des Etudiants" loading="lazy"><div class="site-card-body"><span class="cat">gestion des etudiants Inscrits</span><p>Application desktop en Java Swing : formulaire de réservation avec salle, horaires, motif et validation par l'administrateur.</p></div></div>
+        <div class="site-card diaporama-slide"><img src="images/image4.webp" alt="Jeu AfricanPresidents" loading="lazy"><div class="site-card-body"><span class="cat">AfricanPresidents</span><p>Jeu mobile en Flutter : on retrouve le président africain parmi plusieurs portraits, avec score, vies et niveaux de difficulté.</p></div></div>
+        <div class="site-card diaporama-slide"><img src="images/image8.webp" alt="Diagramme de classes UML" loading="lazy"><div class="site-card-body"><span class="cat">Modélisation UML</span><p>Diagramme de classes d'un système de gestion des notes et des scolarités : étudiants, inscriptions, paiements, filières.</p></div></div>
+        <div class="site-card diaporama-slide"><img src="images/image9.webp" alt="Tableau de bord des notes" loading="lazy"><div class="site-card-body"><span class="cat">Gestion des notes</span><p>Application web PHP / MySQL avec tableau de bord : récapitulatif par classe, étudiants, relevés et matières.</p></div></div>
+        <div class="site-card diaporama-slide"><img src="images/image3.webp" alt="Tableau d'enregistrement des notes" loading="lazy"><div class="site-card-body"><span class="cat">Gest-Notes</span><p>application de bureau de gestion des notes d’une classe, écrite en Visual Basic .NET (framework 4.8)</p></div></div>
+        <div class="site-card diaporama-slide"><img src="images/image5.webp" alt="Maquette Figma haute fidélité" loading="lazy"><div class="site-card-body"><span class="cat">Maquette Figma</span><p>Maquette haute fidélité d'une page de vente de chips de manioc : design et graphisme réalisés sur Figma.</p></div></div>
+        <div class="site-card diaporama-slide"><img src="images/manastok-fonctionnalites.webp" alt="ManaStok" loading="lazy"><div class="site-card-body"><span class="cat">ManaStok</span><p>Gestion de stock pour supermarché : produits, mouvements, inventaire, alertes de stock bas, rôles et statistiques.</p></div></div>
+        <div class="site-card diaporama-slide"><img src="images/parvis.webp" alt="Parvis" loading="lazy"><div class="site-card-body"><span class="cat">Parvis</span><p>Formulaire de réservation de place : informations du participant et choix du billet Standard ou VIP.</p></div></div>
+      </div>
+      <button type="button" class="diaporama-btn next" aria-label="Suivant">&#10095;</button>
+    </div>
+    <div class="diaporama-dots"></div>
+  </section>
+
+  <div class="projects-head">
+    <div class="section-header">
+      <p class="section-label">03 · Projets</p>
+      <h2 class="section-title">Mes projets</h2>
+      <p class="section-subtitle">Réalisations Académiques et personnelles, du mobile au design graphique.</p>
+    </div>
+    <div class="filter-tabs">
+      <button type="button" class="filter-tab active" data-filter="all">Tous</button>
+      <button type="button" class="filter-tab" data-filter="mobile">Mobile</button>
+      <button type="button" class="filter-tab" data-filter="web">Web</button>
+      <button type="button" class="filter-tab" data-filter="desktop">Desktop</button>
+      <button type="button" class="filter-tab" data-filter="data">Données</button>
+      <button type="button" class="filter-tab" data-filter="design">Design</button>
+    </div>
+  </div>
+
+  <div class="projects-list"><div class="projects-grid">
+    <div class="project-card" data-category="mobile"><h3 class="project-title">AfricanPresidents</h3><img src="images/image4.webp" alt="AfricanPresidents" class="project-image" loading="lazy"><p class="project-desc">Jeu mobile culturel sur l'histoire des <strong>présidents africains</strong> : logique de jeu complète et gestion d'états fluide.</p><div class="project-techs"><span class="tech-tag">Flutter</span><span class="tech-tag">Dart</span><span class="tech-tag">GitHub</span></div></div>
+    <div class="project-card" data-category="desktop"><h3 class="project-title">Gestion des notes des etudiants</h3><img src="images/image3.webp" alt="Gestion des notes des Etudiants" class="project-image" loading="lazy"><p class="project-desc"> une application de bureau avec interface graphique développée en Visual Basic. Elle permet d'enregistrer les notes des étudiants d'une classe (nom, note dans chaque matière avec la mention validé ou non validé, moyenne générale et rang), selon les coefficients suivants : Tronc commun (3), Spécialité (4) et EPP (3). </p><div class="project-techs"><span class="tech-tag">Visual Basic Net</span><span class="tech-tag">Excel/csv</span></div></div>
+    <div class="project-card" data-category="desktop"><h3 class="project-title">Gestion des salles de réunion</h3><img src="images/image6.webp" alt="Gestion des salles" class="project-image" loading="lazy"><p class="project-desc">Réservation et gestion d'espaces professionnels en <strong>Java Swing</strong>. </p><div class="project-techs"><span class="tech-tag">Java Swing</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Apache Netbeans</span></div></div>
+    <div class="project-card" data-category="web data"><h3 class="project-title">Gestion des notes des étudiants</h3><img src="images/image9.webp" alt="Gestion des notes" class="project-image" loading="lazy"><p class="project-desc">Base de données relationnelle <strong>MySQL</strong> et application web pour calculer les performances académiques de diverses classes. Elle affiche aussi le résultat final par ordre de mérite en fonction de la moyenne générale et permet d'éditer le bulletin de chaque étudiant.</p><div class="project-techs"><span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span><span class="tech-tag">UML / Merise</span></div></div>
+    <div class="project-card" data-category="web data"><h3 class="project-title">Gestion des mémoires soutenus: Memocore</h3><img src="images/image8.webp" alt="Diagramme UML" class="project-image" loading="lazy"><p class="project-desc">Plateforme d'archivage et de consultation des mémoires après soutenance : <strong>MCD/MLD</strong>, UML, puis développement en équipe (MemoCore).est une application Web full-stack développée en PHP selon l'architecture MVC, avec une base de données MySQL. Elle permet de rendre accessibles les mémoires académiques aux personnels de l'UATM, en consultation uniquement, sans possibilité de téléchargement, et disponible 24h/24.</p><div class="project-techs"><span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span><span class="tech-tag">UML</span></div></div>
+    <div class="project-card" data-category="design"><h3 class="project-title">Maquette haute fidélité — Chips de manioc</h3><img src="images/image5.webp" alt="Maquette Figma haute fidélité" class="project-image" loading="lazy"><p class="project-desc">Maquette <strong>haute fidélité</strong> réalisée sur Figma : mise en page, hiérarchie visuelle et identité graphique d'une page de vente de chips de manioc.</p><div class="project-techs"><span class="tech-tag">Figma</span><span class="tech-tag">UI design</span><span class="tech-tag">Graphisme</span></div></div>
+    <div class="project-card" data-category="web"><h3 class="project-title">ManaStok</h3><img src="images/manastok.webp" alt="ManaStok" class="project-image" loading="lazy"><p class="project-desc">Application de <strong>gestion de stock pour supermarché</strong> : produits par catégories, mouvements tracés, inventaire, alertes de stock bas, statistiques et rôles (propriétaire, gérant, administrateur).</p><div class="project-techs"><span class="tech-tag">React</span><span class="tech-tag">Node.JS</span><span class="tech-tag">PostgreSQL</span></div></div>
+    <div class="project-card" data-category="web"><h3 class="project-title">Parvis</h3><img src="images/parvis.webp" alt="Parvis" class="project-image" loading="lazy"><p class="project-desc">Application web de <strong>réservation de place</strong> pour un événement : formulaire participant, billet Standard ou VIP, et espace administrateur.</p><div class="project-techs"><span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span><span class="tech-tag">HTML/CSS</span></div></div>
+    <div class="project-card" data-category="web"><h3 class="project-title">Restoflow</h3><img src="images/Restoflow.webp" alt="Restoflow" class="project-image" loading="lazy"><p class="project-desc">RestoFlow est un système de gestion de restaurant permettant aux clients de commander à distance et de se faire livrer leurs plats, développé en PHP avec une architecture MVC et MySQL (WAMP).</p><div class="project-techs"><span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span><span class="tech-tag">HTML/CSS</span></div></div>
+  </div></div>
+</div>
+
+<section class="contact-section" id="contact">
+  <div class="section-header"><span class="tag">Écrivez-moi</span><h2>Restons en contact</h2><div class="divider"></div></div>
+  <div class="contact-grid">
+    <div class="contact-infos">
+      <h3>Je suis à votre écoute</h3>
+      <p>Un projet, une idée, une question ou simplement l'envie d'échanger autour de la data et de l'IA ? Écrivez-moi.</p>
+      <div class="info-item"><div class="info-text"><h4>Localisation</h4><p>Porto-Novo, Bénin</p></div></div>
+      <div class="info-item"><div class="info-text"><h4>Email</h4><p><a href="mailto:valeriesedjrodohou@gmail.com">valeriesedjrodohou@gmail.com</a></p></div></div>
+      <div class="info-item"><div class="info-text"><h4>LinkedIn</h4><p><a href="https:/https://www.linkedin.com/in/val%C3%A9rie-dohou-ba1879453/" target="_blank" rel="noopener">Valérie Sèdjro DOHOU</a></p></div></div>
+      <div class="info-item"><div class="info-text"><h4>GitHub</h4><p><a href="https://github.com/valeriesedjrodohou" target="_blank" rel="noopener">github.com/valeriesedjrodohou</a></p></div></div>
+    </div>
+    <div class="contact-form">
+      <h3>Envoyez-moi un message</h3>
+      <form id="contactForm">
+        <div class="form-row"><div class="form-group"><label for="prenom">Prénom</label><input id="prenom" placeholder="Votre prénom"></div><div class="form-group"><label for="nom">Nom</label><input id="nom" placeholder="Votre nom"></div></div>
+        <div class="form-group"><label for="email">Email</label><input type="email" id="email" placeholder="votre@email.com" required></div>
+        <div class="form-group"><label for="sujet">Sujet</label><select id="sujet"><option>Question sur un projet</option><option>Proposition de collaboration</option><option>Stage / opportunité</option><option>Autre</option></select></div>
+        <div class="form-group"><label for="message">Message</label><textarea id="message" placeholder="Écrivez votre message ici..." required></textarea></div>
+        <button type="submit" class="form-submit">Envoyer le message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="faq-section">
+  <div class="section-header"><span class="tag">Questions fréquentes</span><h2>FAQ</h2><div class="divider"></div></div>
+  <div class="faq-grid">
+    <div class="faq-card"><h4>Quelles technologies utilisez-vous ?</h4><p>Flutter et Dart, React et NestJS, Java Swing, Python, SQL (MySQL, PostgreSQL), PHP, HTML/CSS, avec UML et Merise pour la modélisation.</p></div>
+    <div class="faq-card"><h4>Quel est votre objectif ?</h4><p>Me spécialiser en data visualisation appliquée à l'IA, pour rendre les modèles de données lisibles et humains.</p></div>
+    <div class="faq-card"><h4>Faites-vous aussi du design ?</h4><p>Oui : je réalise des maquettes haute fidélité sur Figma, comme celle de chips de manioc présentée dans mes projets.</p></div>
+    <div class="faq-card"><h4>Comment vous joindre ?</h4><p>Par le formulaire de cette page, par email ou sur LinkedIn. Je suis ouverte aux collaborations.</p></div>
+  </div>
+</section>
+
+<div class="quote-section"><blockquote>Un regard différent et sincère sur le monde, une personnalité entière au service de la création.</blockquote><cite>Valérie Sèdjro DOHOU</cite></div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><h3>Valérie Sèdjro DOHOU</h3><p>Étudiante en Systèmes Informatiques et Logiciels, tournée vers la data et l'IA.</p></div>
+    <div class="footer-links"><h4>Navigation</h4><ul><li><a href="#accueil">Accueil</a></li><li><a href="#a-propos">À propos</a></li><li><a href="#competences">Compétences</a></li><li><a href="#projets">Projets</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div class="footer-links"><h4>Réseaux</h4><ul><li><a href="https://github.com/valeriesedjrodohou" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/val%C3%A9rie-s%C3%A8djro-dohou-586332403" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>© 2027 Valérie Sèdjro DOHOU · Mon portfolio</p></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
